@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\tspne\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj": {}
+    "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj": {}
   },
   "projects": {
-    "C:\\Users\\tspne\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj": {
+    "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\tspne\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj",
+        "projectUniqueName": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj",
         "projectName": "FailSafeWeatherMonitor",
-        "projectPath": "C:\\Users\\tspne\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj",
-        "packagesPath": "C:\\Users\\tspne\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\tspne\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\obj\\",
+        "projectPath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj",
+        "packagesPath": "C:\\Users\\fremi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\tspne\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\fremi\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -52,6 +51,26 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[11.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[11.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[11.0.0, )"
+            },
+            "Spectre.Console": {
+              "target": "Package",
+              "version": "[0.57.2, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
