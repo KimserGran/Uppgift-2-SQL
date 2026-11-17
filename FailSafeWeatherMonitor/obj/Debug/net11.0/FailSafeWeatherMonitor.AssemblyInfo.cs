@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FailSafeWeatherMonitor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f5e8eeaebfa216da62003587a46d4ac55770efa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a68127fbf38e918c11ca364a652fe4b4121f41c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("FailSafeWeatherMonitor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FailSafeWeatherMonitor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
