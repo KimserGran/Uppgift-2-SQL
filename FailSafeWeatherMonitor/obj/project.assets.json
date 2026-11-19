@@ -620,6 +620,29 @@
         "build": {
           "buildTransitive/net8.0/_._": {}
         }
+      },
+      "FailSafeWeatherMonitor.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "compile": {
+          "bin/placeholder/FailSafeWeatherMonitor.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/FailSafeWeatherMonitor.Core.dll": {}
+        }
+      },
+      "FailSafeWeatherMonitor.Data/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "FailSafeWeatherMonitor.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/FailSafeWeatherMonitor.Data.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/FailSafeWeatherMonitor.Data.dll": {}
+        }
       }
     }
   },
@@ -1492,10 +1515,22 @@
         "system.threading.ratelimiting.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "FailSafeWeatherMonitor.Core/1.0.0": {
+      "type": "project",
+      "path": "../FailSafeWeatherMonitor.Core/FailSafeWeatherMonitor.Core.csproj",
+      "msbuildProject": "../FailSafeWeatherMonitor.Core/FailSafeWeatherMonitor.Core.csproj"
+    },
+    "FailSafeWeatherMonitor.Data/1.0.0": {
+      "type": "project",
+      "path": "../FailSafeWeatherMonitor.Data/FailSafeWeatherMonitor.Data.csproj",
+      "msbuildProject": "../FailSafeWeatherMonitor.Data/FailSafeWeatherMonitor.Data.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net11.0": [
+      "FailSafeWeatherMonitor.Core >= 1.0.0",
+      "FailSafeWeatherMonitor.Data >= 1.0.0",
       "Microsoft.EntityFrameworkCore.SqlServer >= 11.0.0",
       "Microsoft.EntityFrameworkCore.Tools >= 11.0.0",
       "Microsoft.Extensions.Configuration.Json >= 11.0.0",
@@ -1509,9 +1544,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj",
-      "projectName": "FailSafeWeatherMonitor",
-      "projectPath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj",
+      "projectUniqueName": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.Console.csproj",
+      "projectName": "FailSafeWeatherMonitor.Console",
+      "projectPath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.Console.csproj",
       "packagesPath": "C:\\Users\\fremi\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\obj\\",
       "projectStyle": "PackageReference",
@@ -1534,7 +1569,14 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor.Core\\FailSafeWeatherMonitor.Core.csproj": {
+              "projectPath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor.Core\\FailSafeWeatherMonitor.Core.csproj"
+            },
+            "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor.Data\\FailSafeWeatherMonitor.Data.csproj": {
+              "projectPath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor.Data\\FailSafeWeatherMonitor.Data.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "tRH1opBbaPQ=",
+  "dgSpecHash": "XptvMViDozw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.csproj",
+  "projectFilePath": "C:\\Users\\fremi\\source\\repos\\Uppgift-2-SQL\\FailSafeWeatherMonitor\\FailSafeWeatherMonitor.Console.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\fremi\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.18\\microsoft.bcl.cryptography.9.0.18.nupkg.sha512",
     "C:\\Users\\fremi\\.nuget\\packages\\microsoft.data.sqlclient\\7.1.1\\microsoft.data.sqlclient.7.1.1.nupkg.sha512",

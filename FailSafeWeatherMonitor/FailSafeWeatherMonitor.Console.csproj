@@ -18,6 +18,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\FailSafeWeatherMonitor.Core\FailSafeWeatherMonitor.Core.csproj" />
+    <ProjectReference Include="..\FailSafeWeatherMonitor.Data\FailSafeWeatherMonitor.Data.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Update="appsettings.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
