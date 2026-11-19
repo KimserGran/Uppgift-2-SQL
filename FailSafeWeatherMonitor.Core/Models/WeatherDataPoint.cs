@@ -1,4 +1,4 @@
-namespace FailSafeWeatherMonitor.Models;
+namespace FailSafeWeatherMonitor.Core.Models;
 
 public class WeatherDataPoint
 {
