@@ -4,7 +4,7 @@
    asdasdasd
    Problem 1:asdasda
        Lösning 1:
-2. Databasmodell,DbContext och Migrations
+2. Databasmodell,DbContext,DbContextFactory och Migrations
 3. Filimport,Validering och Felloggning
 4. Live API-intergration
 5. Konsul-UI och Statistik
