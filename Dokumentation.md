@@ -12,4 +12,5 @@
 
 # Problem och Lösningar
 
+* 
 * Val av kod-design i DbFactory ( lektions kod vs NuGets packet)
