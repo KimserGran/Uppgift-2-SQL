@@ -12,6 +12,8 @@
 
 # Problem och Lösningar
 
-* 
+* Github-.vs/.ignore
 * Val av kod-design i DbFactory ( lektions kod vs NuGets packet)
+* SQL
+* Körbar oavsett
 * 
