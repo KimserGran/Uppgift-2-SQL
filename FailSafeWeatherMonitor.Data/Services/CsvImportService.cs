@@ -108,7 +108,7 @@ public class CsvImportService
         }
         catch (Exception ex)
         {
-            Console.WriteLine($"Import failed: {ex.Message}");
+            Console.WriteLine($"Import failed: {ex}");
         }
 
         void RejectLine(string line)
