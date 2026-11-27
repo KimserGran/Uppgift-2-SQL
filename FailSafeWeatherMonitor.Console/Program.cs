@@ -8,7 +8,7 @@ using Spectre.Console;
 using Spectre.Console.Rendering;
 
 Console.OutputEncoding = Encoding.UTF8;
-//StartupAnimation.Run();
+StartupAnimation.Run();
 
 return new WeatherDashboard().Run();
 
