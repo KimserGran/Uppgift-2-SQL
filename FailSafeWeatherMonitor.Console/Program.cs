@@ -8,7 +8,7 @@ using Spectre.Console;
 using Spectre.Console.Rendering;
 
 Console.OutputEncoding = Encoding.UTF8;
-StartupAnimation.Run();
+//StartupAnimation.Run();
 
 return new WeatherDashboard().Run();
 
@@ -541,14 +541,12 @@ sealed class WeatherDashboard
             new Rule($"[{Accent} bold]IMPORTERA CSV[/]")
                 .RuleStyle(Muted));
 
-        string path = AnsiConsole.Prompt(
-            new TextPrompt<string>("Sökväg till CSV")
-                .DefaultValue(DefaultCsvPath()));
-
-        path = path.Trim().Trim('"');
+        
 
         try
         {
+            string path = DefaultCsvPath();
+
             var file = new FileInfo(path);
 
             if (!file.Exists || file.Length == 0)
@@ -660,37 +658,27 @@ sealed class WeatherDashboard
             Pause(ex.Message);
         }
     }
-
     private static string DefaultCsvPath()
     {
-        const string fileName = "weather_data.csv";
+        var directory = new DirectoryInfo(AppContext.BaseDirectory);
 
-        string outputPath = Path.Combine(
-            AppContext.BaseDirectory,
-            fileName);
-
-        if (File.Exists(outputPath))
+        while (directory is not null)
         {
-            return outputPath;
-        }
+            string path = Path.Combine(
+                directory.FullName,
+                "FailSafeWeatherMonitor.Data",
+                "Services",
+                "weather_data.csv");
 
-        for (
-            var directory = new DirectoryInfo(AppContext.BaseDirectory);
-            directory is not null;
-            directory = directory.Parent)
-        {
-            if (File.Exists(
-                Path.Combine(
-                    directory.FullName,
-                    "FailSafeWeatherMonitor.Console.csproj")))
+            if (File.Exists(path))
             {
-                return Path.Combine(
-                    directory.FullName,
-                    fileName);
+                return path;
             }
+
+            directory = directory.Parent;
         }
 
-        return outputPath;
+        throw new FileNotFoundException("weather_data.csv hittades inte.");
     }
 
     private static Panel Card(
