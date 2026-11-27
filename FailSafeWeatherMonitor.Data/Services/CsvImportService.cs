@@ -1,6 +1,5 @@
 ﻿using System.Globalization;
 using FailSafeWeatherMonitor.Core.Models;
-using Microsoft.EntityFrameworkCore;
 
 namespace FailSafeWeatherMonitor.Data.Services;
 
